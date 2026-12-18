@@ -1,5 +1,5 @@
 {
-  "contentHash": "e5fcd7c4d75583bd3fab860fdefce629b7c726a43d4d160b46ae69c0a0f8d0f4",
+  "contentHash": "6e22393ae60765d2b3865d437d501f5bf94ad5d254d7f53610698764c1f4a357",
   "contentStage": "substantive",
   "counts": {
     "activityDays": 0,
@@ -15,14 +15,14 @@
     "reviews": 0,
     "weeklyReviews": 0
   },
-  "generatedAt": "2026-12-18T04:38:00.481Z",
+  "generatedAt": "2026-12-18T04:44:37.823Z",
   "generator": "@gnaroshi/publisher@0.1.0",
   "graphEligible": false,
   "metricEligible": false,
   "schemaVersion": 1,
   "sourceCommits": {
     "paperLab": "6b0c127979fedbcd1a47f79f16f1b257458b6b78",
-    "writing": "0e370895aafb625d8efc82f0024be61d8f2b8cef"
+    "writing": "3277a9094727271f2001b7de37eebe9444e0fe1a"
   },
   "state": "generated",
   "weeklyReviewEligible": false
