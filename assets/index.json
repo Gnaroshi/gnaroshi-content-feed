@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "alt": "Gnaroshi Studio의 128픽셀 아이콘",
+    "byteSize": 1576,
+    "contentHash": "3b0be3572dd5af739378c037fa198ea828259c9038ef8d452cb99902689678d2",
+    "filename": "c839a8e20be3ff0a6e62bd0f175d241a45debf24264703b01c28b71cb9d3daff.png",
+    "height": 128,
+    "id": "3b0be3572dd5af739378c037fa198ea828259c9038ef8d452cb99902689678d2",
+    "mediaType": "image/png",
+    "provenance": "author-selected public writing asset",
+    "publicPath": "/assets/3b0be3572dd5af739378c037fa198ea828259c9038ef8d452cb99902689678d2/c839a8e20be3ff0a6e62bd0f175d241a45debf24264703b01c28b71cb9d3daff.png",
+    "schemaVersion": 1,
+    "width": 128
+  }
+]
