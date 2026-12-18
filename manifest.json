@@ -1,10 +1,10 @@
 {
-  "contentHash": "6e22393ae60765d2b3865d437d501f5bf94ad5d254d7f53610698764c1f4a357",
-  "contentStage": "substantive",
+  "contentHash": "c9a73861cd05863e59caee1bfb115bd979f2b59f25d5e72dbb8307179b5462ee",
+  "contentStage": "working",
   "counts": {
     "activityDays": 0,
-    "assets": 1,
-    "blogPosts": 2,
+    "assets": 0,
+    "blogPosts": 1,
     "formulaRecalls": 0,
     "graphEdges": 0,
     "graphNodes": 0,
@@ -22,7 +22,7 @@
   "schemaVersion": 1,
   "sourceCommits": {
     "paperLab": "6b0c127979fedbcd1a47f79f16f1b257458b6b78",
-    "writing": "3277a9094727271f2001b7de37eebe9444e0fe1a"
+    "writing": "a64a38ce7628e0a1ccf87074233f19940a2071f5"
   },
   "state": "generated",
   "weeklyReviewEligible": false
